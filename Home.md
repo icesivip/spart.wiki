@@ -1,12 +1,16 @@
 # Welcome to the robot wiki!
 
-This is the repository for the group *ROBOT* (Research On Building industrial Operation Technologies). We are part of the [VIP](http://www.vip.gatech.edu/) teams, from [University Icesi](https://www.icesi.edu.co/), Cali Colombia. 
+This is the repository for the group *SPART* (Simulation, Programming, Automation and Robotic Team). We are part of the [VIP](http://www.vip.gatech.edu/) teams, from [University Icesi](https://www.icesi.edu.co/), Cali Colombia. 
 
 We aim to:
 * To enhance mechanical activities through automation of whole or part of them.
 * To simulate automated process using construction toy kits.
 * To design improvements to actual process
 * To validate the functionality of the prototypes constructed
+
+Issues Involved or Addressed
+
+Automation of control systems for the industrial processes operation. Design, construction, operation, and use of robots, as well as computer systems for their control, sensory feedback, and information processing.
 
 You can see our projects in here, and you can expect to find in any project the following items:
 
