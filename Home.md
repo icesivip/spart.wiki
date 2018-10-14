@@ -1,6 +1,6 @@
 # Welcome to the SPART wiki!
 
-This is the repository for the group *SPART* (Simulation, Programming, Automation and Robotic Team). We are part of the [VIP](http://www.vip.gatech.edu/) teams, from [University Icesi](https://www.icesi.edu.co/), Cali Colombia. 
+This is the repository for the group *SPART* (Simulation, Programming, Automation and Robotic Team). We are part of the [Icesi VIP teams](http://www.icesi.edu.co/vip) from [University Icesi](https://www.icesi.edu.co/), Cali Colombia, associated with [VIP Gatech Program](http://www.vip.gatech.edu/).
 
 We aim to:
 * To enhance mechanical activities through automation of whole or part of them.
