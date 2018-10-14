@@ -1,4 +1,4 @@
-# Welcome to the robot wiki!
+# Welcome to the SPART wiki!
 
 This is the repository for the group *SPART* (Simulation, Programming, Automation and Robotic Team). We are part of the [VIP](http://www.vip.gatech.edu/) teams, from [University Icesi](https://www.icesi.edu.co/), Cali Colombia. 
 
@@ -8,7 +8,7 @@ We aim to:
 * To design improvements to actual process
 * To validate the functionality of the prototypes constructed
 
-Issues Involved or Addressed
+*Issues Involved or Addressed*
 
 Automation of control systems for the industrial processes operation. Design, construction, operation, and use of robots, as well as computer systems for their control, sensory feedback, and information processing.
 
