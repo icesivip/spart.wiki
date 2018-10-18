@@ -5,4 +5,4 @@ Este es el texto bajo el título principal
 * elemento 2
 * elemento 3
 
-Para cualquier duda, por favor busque aquí: [El oráculo de nuestros tiempos](www.google.com)
+Para cualquier duda, por favor busque aquí: [El oráculo de nuestros tiempos](http://www.google.com)
