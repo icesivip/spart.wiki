@@ -13,6 +13,7 @@ The VIP project started by doing brainstorming, deciding the equipment to make a
 ## Investigation Problem 
 
      ¿How make better the inventory process in the industry by using automatized equipment?
+
 ### Justification
 
      It was identified that the inventory process in a company could be improved with implementation of an automated vehicle capable of identifying and having in control each of the elements in an inventory warehouse.
