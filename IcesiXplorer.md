@@ -10,7 +10,7 @@ Autonomous, Paths, Robot, Vehicle, GPS, Mobility, Programing, Fischertechnik,
 Investigation problem
 How to build and designs and autonomous vehicle capable of traversing Icesi’s campus, identifying all accessible paths for itself, based on its locomotive system, all this keeping its material integrity (the vehicle should be able to avoid harm for itself).
 
-##Justification
+## Justification
 The construction of the robot is necessary to show in a definitive way, which are the less accessible paths in Icesi University´s campus. This information is relevant because it can be used for multiple purposes, with integration with other technologies, it could be used to generate a human traffic map at various times of the day inside the university’s facilities, also, Icesi’s staff could use it to perform transportation labors that can be easily automated. This project could offer multiple integration with other VIP projects.
  
 ## Objectives
