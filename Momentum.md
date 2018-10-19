@@ -1,9 +1,11 @@
 # VIP Project
 ## Introduction
-     In the VIP project, the group made up of students from industrial engineering, have decided to focus their learning project in vehicles controlled in two ways, by commands and by automatized. That commands, will be initially controlled by hand and by visual sensors, but the group goal is reach develop a totally automatized vehicle in such a way that can optimize the inventory process, setting aside the classic manual methodology. 
+     
+In the VIP project, the group made up of students from industrial engineering, have decided to focus their learning project in vehicles controlled in two ways, by commands and by automatized. That commands, will be initially controlled by hand and by visual sensors, but the group goal is reach develop a totally automatized vehicle in such a way that can optimize the inventory process, setting aside the classic manual methodology. 
 
 ## Summary
-      The VIP project started by doing brainstorming, deciding the equipment to make and the protection that it would has. As a group, the decision was to make a vehicle controlled at the beginning manually, but the goal is to have a vehicle completely automatized. Initially, when the assemble was joined with pieces of FischerTerchnik by following the instructions of a “controlled vehicle guide”, other partners were making the algorithm which drive the vehicle, in four directions (forward, backwards, left and right), by using buttons.
+      
+The VIP project started by doing brainstorming, deciding the equipment to make and the protection that it would has. As a group, the decision was to make a vehicle controlled at the beginning manually, but the goal is to have a vehicle completely automatized. Initially, when the assemble was joined with pieces of FischerTerchnik by following the instructions of a “controlled vehicle guide”, other partners were making the algorithm which drive the vehicle, in four directions (forward, backwards, left and right), by using buttons.
 ### Key words: Project, vehicle, remote control, sensors, automatized, FischerTechnik, algorithm.
 
 ## Investigation Problem 
